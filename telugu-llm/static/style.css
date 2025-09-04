@@ -1,0 +1,39 @@
+/* Custom styling for TeluguMitra */
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Chat bubble styles */
+.message {
+  max-width: 75%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  line-height: 1.4;
+}
+
+.user-message {
+  background-color: #4f46e5; /* Indigo */
+  color: white;
+  align-self: flex-end;
+  border-bottom-right-radius: 2px;
+}
+
+.bot-message {
+  background-color: #f1f5f9; /* Gray-100 */
+  color: #111827;
+  align-self: flex-start;
+  border-bottom-left-radius: 2px;
+}
+
+/* Feedback buttons */
+.feedback-btn {
+  background-color: #e5e7eb;
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.feedback-btn:hover {
+  background-color: #d1d5db;
+}
